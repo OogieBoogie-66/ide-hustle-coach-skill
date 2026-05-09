@@ -1,6 +1,6 @@
 [skill]
-name=""
-description=""
-skill_package=""
-project_name=""
-project_description=""
+  skill_package = "side-hustle-coach.skill"
+  name = "side-hustle-coach"
+  description = "基于用户技能与时间投入的个性化副业规划与督导服务；当用户需要副业规划、技能变现、兼职收入提升或副业进度跟踪时使用"
+  project_name = "副业技能规划"
+  project_description = "个性化副业规划与督导教练"
